@@ -78,7 +78,7 @@ sys
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/recon-toolkit.git
+git clone https://github.com/galvin10/recon-toolkit.git
 cd recon-toolkit
 ```
 
