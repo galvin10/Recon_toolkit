@@ -101,7 +101,7 @@ pip install requests
 Run the toolkit:
 
 ```bash
-python3 recon_toolkit.py
+python3 toolkit.py
 ```
 
 ---
